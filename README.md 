@@ -1,0 +1,21 @@
+# LLM Data Pipeline Lab
+
+This project demonstrates a simple LLM data preprocessing pipeline using the IMDb dataset from Hugging Face.
+
+## Steps performed
+1. Load the IMDb training split
+2. Initialize the GPT-2 tokenizer
+3. Tokenize the review text
+4. Group tokenized text into fixed-length blocks
+5. Create a PyTorch DataLoader
+6. Inspect one batch of input tensors
+
+## Files
+- `llm_data_pipeline.py` : main pipeline code
+- `requirements.txt` : required Python libraries
+- `README.md` : project description and run instructions
+
+## How to run
+```bash
+pip install -r requirements.txt
+python llm_data_pipeline.py
